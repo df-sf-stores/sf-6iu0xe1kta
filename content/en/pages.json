@@ -63,9 +63,7 @@
     "lead": "The shop is closed for now. Please come back later."
   },
   "about": {
-    "title": "About us",
-    "first": "Write a few lines about who you are and why you started.",
-    "second": "Tell shoppers what you make, how you make it and what you care about.",
+    "title": "About {store}",
     "whatsapp": "Chat on WhatsApp"
   },
   "contact": {

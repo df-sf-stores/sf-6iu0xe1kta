@@ -10,9 +10,10 @@ export const AboutPage = () => {
     <Layout>
       <section className={styles.split}>
         <div className={styles.page}>
-          <h1 className={styles.title}>{t('pages.about.title')}</h1>
-          <p className={styles.lead}>{t('pages.about.first')}</p>
-          <p className={styles.lead}>{t('pages.about.second')}</p>
+          {/* The store's own words from its settings (name, tagline, description), each shown once; nothing copied into content/. */}
+          <h1 className={styles.title}>{t('pages.about.title', { store: store.name })}</h1>
+          {store.tagline ? <p className={styles.tagline}>{store.tagline}</p> : null}
+          {store.description ? <p className={styles.lead}>{store.description}</p> : null}
           {place || store.contactPhone || store.contactEmail || whatsapp ? (
             <section className={styles.details} aria-labelledby="about-reach">
               <h2 id="about-reach" className={styles.term}>
