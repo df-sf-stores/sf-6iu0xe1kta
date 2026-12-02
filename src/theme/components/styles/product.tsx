@@ -15,7 +15,7 @@ export const product = {
   gift: clsx('grid basis-[100%] gap-y-3 gap-x-3'),
   heart: clsx(heartBase, 'group-[:nth-child(n)]/product-buy:border-line group-[:nth-child(n)]/product-buy:text-ink'),
   heartBase,
-  heartOn: clsx('group-[:nth-child(n)]/product-buy:border-accent group-[:nth-child(n)]/product-buy:text-accent'),
+  heartOn: clsx('group-[:nth-child(n)]/product-buy:border-ink group-[:nth-child(n)]/product-buy:text-accent'),
   highlights: clsx('pl-4.5 m-0 text-ink-soft'),
   info: clsx('flex min-w-0 flex-col items-start gap-y-3.5 gap-x-3.5'),
   kindNote: clsx('m-0 basis-[100%] text-ink-soft text-[14px]'),

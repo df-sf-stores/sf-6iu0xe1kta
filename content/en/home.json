@@ -1,75 +1,125 @@
 {
+  "retry": "Try again",
   "hero": {
-    "eyebrow": "New season",
-    "title": "Made to",
-    "accent": "move",
-    "lead": "Shoes for every day, every street and every plan.",
-    "shop": "Shop all shoes",
-    "newest": "New arrivals",
-    "alt": "A red high-top trainer with a strap and a light-up sole, on a pale studio background"
+    "title": "Footwear made around your feet",
+    "lead": "Diabetic and orthopaedic footwear shaped from a digital foot pressure scan and a foam-box impression of your feet, with arch support, extra depth and pressure relief built in.",
+    "shop": "Shop all footwear",
+    "book": "Book a foot scan",
+    "slides": "Background photos",
+    "slide": "Show photo {number} of {count}",
+    "pause": "Pause the photos",
+    "play": "Play the photos"
   },
-  "styles": {
+  "trust": {
+    "label": "Why shop with us",
+    "scan": {
+      "title": "Digital foot scan",
+      "body": "Pressure mapped before we make your pair"
+    },
+    "custom": {
+      "title": "Custom made",
+      "body": "Built from an impression of your feet"
+    },
+    "diabetic": {
+      "title": "Made for diabetic feet",
+      "body": "Extra depth and pressure relief"
+    },
+    "visit": {
+      "title": "Home visits in {city}",
+      "titleAnywhere": "Home visits",
+      "body": "We come to you for the scan"
+    }
+  },
+  "categories": {
     "eyebrow": "Browse",
-    "title": "Shop by style",
-    "all": "Shop all"
+    "title": "Shop by category",
+    "lead": "From everyday diabetic sandals to festive pairs, each made with the support your feet need.",
+    "all": "Shop all",
+    "failed": "We couldn't load the categories just now."
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "From your foot scan to your door",
+    "lead": "Every pair is made for one person. Here is how yours comes together.",
+    "alt": "A shoemaker's hands carving the sole of a foot-shaped shoe last",
+    "story": "Our story",
+    "scan": {
+      "title": "Scan",
+      "body": "A digital foot pressure scan shows where your feet carry their weight and where they need relief."
+    },
+    "impression": {
+      "title": "Impression",
+      "body": "You step into a foam box, which keeps an exact impression of the shape of each foot."
+    },
+    "crafted": {
+      "title": "Crafted",
+      "body": "We build your pair around both, with arch support, extra depth and pressure relief where you need it."
+    },
+    "delivered": {
+      "title": "Delivered",
+      "body": "Your finished pair comes to you, ready to wear, with help on hand if anything needs adjusting."
+    }
   },
   "newest": {
     "eyebrow": "Fresh pairs",
     "title": "Just dropped",
     "all": "See all new",
-    "empty": "New pairs will show here soon."
+    "empty": "New pairs will show here soon.",
+    "failed": "We couldn't load the newest pairs just now."
   },
-  "duo": {
-    "everyday": "Everyday pairs",
-    "everydayAlt": "Two pairs of trainers side by side on green grass",
-    "fresh": "New arrivals",
-    "freshAlt": "A pair of red trainers on a wooden deck scattered with leaves",
-    "shop": "Shop"
+  "needs": {
+    "eyebrow": "Shop by need",
+    "title": "Footwear for what your feet are telling you",
+    "lead": "Start from the problem, and we will point you to the pairs made for it.",
+    "shop": "See the pairs",
+    "diabetes": {
+      "title": "Diabetes",
+      "body": "Soft, roomy pairs with extra depth and pressure relief for sensitive feet."
+    },
+    "flat": {
+      "title": "Flat feet",
+      "body": "Arch support built into the footbed, shaped to your own arch."
+    },
+    "heel": {
+      "title": "Heel pain",
+      "body": "Cushioning and support that take pressure off the heel as you walk."
+    },
+    "length": {
+      "title": "Leg length difference",
+      "body": "Height-corrected soles that balance a difference between your legs."
+    }
+  },
+  "spotlight": {
+    "eyebrow": "In the spotlight",
+    "title": "A pair worth a closer look",
+    "body": "Like every pair we make, it can be made to your own foot scan and impression.",
+    "builtIn": "Built into our footwear",
+    "arch": "Arch support",
+    "depth": "Extra depth",
+    "relief": "Pressure relief",
+    "view": "View details",
+    "all": "Shop all"
   },
   "fit": {
     "eyebrow": "Find your fit",
-    "title": "The right size, first time",
-    "body": "Tell shoppers how your sizes run, how to measure their feet and what to do if a pair doesn't fit.",
-    "help": "Sizing questions",
-    "story": "Our story",
-    "alt": "A runner tying the laces of a black and pink running shoe on a bench"
+    "title": "Not sure of your size? We measure for you",
+    "body": "Because every pair is made from your own scan and impression, you never have to guess at a size chart.",
+    "point1": "A digital foot pressure scan maps how you stand and walk.",
+    "point2": "A foam-box impression records the exact shape of each foot.",
+    "point3": "Home visits across {city}, or visit us at our shop.",
+    "point3Anywhere": "Home visits, or visit us at our shop.",
+    "help": "Sizing questions"
   },
-  "picks": {
-    "eyebrow": "Keep browsing",
-    "title": "More pairs to explore",
-    "all": "Shop all"
+  "faq": {
+    "all": "See all questions",
+    "yourCity": "your city",
+    "body": "## Common questions\n\nQ: How is my pair made to fit?\nWe take a digital foot pressure scan and a foam-box impression of your feet, then build your pair around both, with arch support, extra depth and pressure relief where you need them.\n\nQ: Can you come to my home?\nYes. We offer home visits across {city} for the scan and impression. Message us on WhatsApp to book a time.\n\nQ: Is your footwear suitable for diabetic feet?\nOur diabetic footwear is made with extra depth and pressure relief for sensitive feet. Ask your doctor if you have specific medical advice to follow.\n\nQ: What if my pair needs adjusting?\nGet in touch and we will help.\n[Contact us](/contact/)"
   },
-  "banner": {
-    "title": "Every pair, one place",
-    "body": "See the whole range, from everyday trainers to shoes for best.",
-    "action": "Shop all",
-    "alt": "Looking down at a pair of white trainers on dark asphalt"
-  },
-  "promises": {
-    "label": "Shopping with us",
-    "secure": {
-      "title": "Secure checkout",
-      "body": "Checkout over an encrypted connection."
-    },
-    "track": {
-      "title": "Track your order",
-      "body": "Follow each order from your account."
-    },
-    "save": {
-      "title": "Save your favourites",
-      "body": "Keep a wishlist of the pairs you have your eye on."
-    }
-  },
-  "signup": {
-    "title": "Join the club",
-    "body": "Create an account to save pairs you love, follow your orders and check out faster.",
-    "action": "Create an account"
-  },
-  "featured": {
-    "title": "Featured"
-  },
-  "range": {
-    "title": "Shop by category",
-    "shopAll": "Shop all {name}"
+  "club": {
+    "eyebrow": "Join the club",
+    "title": "Keep your feet in good hands",
+    "body": "Create an account to save the pairs you love, follow your orders and check out faster.",
+    "action": "Create an account",
+    "signIn": "Sign in"
   }
 }
