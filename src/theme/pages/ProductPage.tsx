@@ -16,7 +16,7 @@ export const ProductPage = () => {
   const product = page.product
   if (page.status === 'missing' || page.status === 'error' || !product) {
     return (
-      <Layout>
+      <Layout chat="wide">
         <section className={shop.page}>
           {page.status === 'missing' ? (
             <Notice main title={t('shop.product.missing')} lead={t('shop.product.missingLead')}>
@@ -49,7 +49,7 @@ export const ProductPage = () => {
   const firstMissing = page.missing[0]
   const specs = product.specs.filter((s) => s.versionId === null || s.versionId === page.version?.id)
   return (
-    <Layout>
+    <Layout chat="wide">
       <section className={shop.page}>
         <Breadcrumbs crumbs={[{ label: t('shop.crumbs.home'), href: '/' }, ...(page.listing ? [{ label: page.listing.name ?? t('shop.collection.all'), href: page.listing.href }] : []), { label: product.name, href: product.href }]} t={t} className={shop.crumbs} />
         <div className={styles.product}>

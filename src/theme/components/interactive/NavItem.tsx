@@ -1,24 +1,36 @@
 'use client'
 
 import { clsx } from 'clsx'
-import { useRef, useState } from 'react'
-import { Link, useStorefront, type MenuItem } from '@dripfunnel/storefront-core/theme'
-import { layout as styles } from '../styles/layout'
+import { ChevronDown } from 'lucide-react'
+import { useRef, useState, type ReactNode } from 'react'
+import { Link } from '@dripfunnel/storefront-core/theme'
+import { header as styles } from '../styles/header'
 
-export const NavItem = ({ item }: { item: MenuItem }) => {
-  const { t } = useStorefront()
+/**
+ * One desktop menu item: a link, and with `panel` a dropdown that opens on hover, on focus and from its chevron button,
+ * and closes on Escape (focus goes back to the button). `wide` spreads the panel across the header as a mega menu.
+ */
+export const NavItem = ({ label, href, panel, toggleLabel, wide = false }: { label: string; href: string; panel?: ReactNode; toggleLabel?: string; wide?: boolean }) => {
   const [open, setOpen] = useState(false)
   const toggle = useRef<HTMLButtonElement>(null)
   const leaving = useRef<ReturnType<typeof setTimeout>>(undefined)
   const hovered = useRef(false)
-  const focused = useRef(false)
   const show = (value: boolean) => {
     clearTimeout(leaving.current)
     setOpen(value)
   }
+  if (!panel) {
+    return (
+      <div className={styles.navItem}>
+        <Link href={href} className={styles.navLink}>
+          {label}
+        </Link>
+      </div>
+    )
+  }
   return (
     <div
-      className={styles.navItem}
+      className={wide ? styles.navItemWide : styles.navItem}
       onKeyDown={(e) => {
         if (e.key !== 'Escape' || !open) return
         show(false)
@@ -32,37 +44,24 @@ export const NavItem = ({ item }: { item: MenuItem }) => {
       onPointerLeave={(e) => {
         if (e.pointerType !== 'mouse') return
         hovered.current = false
-        if (!focused.current) show(false)
-      }}
-      onFocus={(e) => {
-        focused.current = true
-        if (e.target === (toggle.current as EventTarget | null)) clearTimeout(leaving.current)
-        else show(true)
+        leaving.current = setTimeout(() => setOpen(false), 120)
       }}
       onBlur={() => {
-        focused.current = false
-        leaving.current = setTimeout(() => setOpen(false), 0)
+        leaving.current = setTimeout(() => {
+          if (!hovered.current) setOpen(false)
+        }, 0)
       }}
+      onFocus={() => clearTimeout(leaving.current)}
     >
-      <Link href={item.href} className={styles.navLink}>
-        {item.label}
+      <Link href={href} className={styles.navLink}>
+        {label}
       </Link>
-      {item.children.length ? (
-        <>
-          <button ref={toggle} type="button" className={styles.subToggle} aria-expanded={open} aria-label={t('common.nav.submenu', { item: item.label })} onClick={() => show(hovered.current || !open)}>
-            <svg className={styles.icon} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-          </button>
-          <div className={open ? clsx(styles.subnavBase, styles.subnavOpen) : styles.subnav}>
-            {item.children.map((child) => (
-              <Link key={child.id} href={child.href} className={styles.subLink}>
-                {child.label}
-              </Link>
-            ))}
-          </div>
-        </>
-      ) : null}
+      <button ref={toggle} type="button" className={styles.navToggle} aria-expanded={open} aria-label={toggleLabel} onClick={() => show(hovered.current || !open)}>
+        <ChevronDown className={clsx(styles.chevron, open && styles.chevronOpen)} aria-hidden="true" strokeWidth={2} />
+      </button>
+      <div className={clsx(wide ? styles.megaPanel : styles.dropPanel, open ? styles.panelOpen : styles.panelClosed)} inert={!open}>
+        {panel}
+      </div>
     </div>
   )
 }
