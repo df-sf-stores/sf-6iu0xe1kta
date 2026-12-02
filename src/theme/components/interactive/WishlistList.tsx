@@ -63,7 +63,7 @@ export const WishlistList = () => {
       <ul className={styles.wishlist}>
         {wishlist.items.map((item) => (
           <li key={item.id} className={styles.wished}>
-            <ProductCard product={item} actions={false} />
+            <ProductCard product={item} />
             <Actions item={item} onRemove={() => wishlist.remove(item.id)} busy={wishlist.busy} />
           </li>
         ))}

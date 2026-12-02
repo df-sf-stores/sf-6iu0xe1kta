@@ -2,7 +2,7 @@ import { clsx } from 'clsx'
 
 // The page styles' Tailwind classes, by the names the theme's markup uses (storefront ARCHITECTURE §3.4 "Classes").
 export const page = {
-  action: clsx('py-0 px-5.5 inline-flex min-h-12 items-center rounded-button bg-ink text-bg font-semibold no-underline hover:[filter:brightness(0.94)] focus-visible:[outline:2px_solid_var(--color-focus)] focus-visible:outline-offset-[2px]'),
+  action: clsx('py-0 px-5.5 inline-flex min-h-12 items-center rounded-button bg-accent text-accent-ink font-semibold no-underline hover:[filter:brightness(0.94)] focus-visible:[outline:2px_solid_var(--color-focus)] focus-visible:outline-offset-[2px]'),
   choice: clsx('focus-visible:[outline:2px_solid_var(--color-focus)] focus-visible:outline-offset-[2px] py-0 px-4.5 border border-line flex min-h-14 items-center rounded-card bg-surface text-ink font-semibold no-underline'),
   choices: clsx('grid w-full max-w-[560px] gap-y-3 gap-x-3'),
   detail: clsx('flex flex-col'),

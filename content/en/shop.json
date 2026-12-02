@@ -5,7 +5,6 @@
   "card": {
     "from": "From",
     "soldOut": "Sold out",
-    "shopNow": "Shop now",
     "noPicture": "No picture yet"
   },
   "listing": {

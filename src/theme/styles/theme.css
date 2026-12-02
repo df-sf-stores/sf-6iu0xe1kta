@@ -1,69 +1,44 @@
 @theme {
-  /* Fonts: an elegant serif for headings, a clear sans for reading (both on core's Google Fonts allowlist). */
-  --google-fonts: 'DM Serif Display', 'Plus Jakarta Sans';
-  --font-heading: 'DM Serif Display', Georgia, 'Times New Roman', serif;
-  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', roboto, sans-serif;
-  --heading-weight: 400;
-  --brand-weight: 400;
-  --heading-case: none;
-  --heading-spacing: -0.01em;
-
-  /* Fluid type scale. */
-  --text-display: clamp(2.5rem, 1.55rem + 4.2vw, 4.75rem);
-  --text-display--line-height: 1.04;
-  --text-h2: clamp(1.875rem, 1.4rem + 2vw, 3rem);
-  --text-h2--line-height: 1.1;
-  --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
-  --text-h3--line-height: 1.25;
-  --text-lead: clamp(1rem, 0.95rem + 0.3vw, 1.1875rem);
-  --text-lead--line-height: 1.65;
-
-  /* Warm cream surfaces, deep navy ink, a sunshine accent and one calm green for trust. */
-  --color-bg: #fbf7f0;
+  --color-bg: #f5f5f3;
   --color-surface: #fff;
-  --color-soft: #f4ede1;
-  --color-tint: #efe4d2;
-  --color-ink: #14233a;
-  --color-ink-soft: #334155;
-  --color-muted: #5a6472;
-  --color-line: #e7ddcd;
-  --color-accent: #a8540a;
+  --color-soft: #ebebe8;
+  --color-tint: #e4e4df;
+  --color-ink: #111;
+  --color-ink-soft: #333;
+  --color-muted: #5f5f5c;
+  --color-line: #dcdcd7;
+  --color-accent: #c23c0f;
   --color-accent-ink: #fff;
-  --color-sun: #f0b03f;
-  --color-sun-soft: #fbe7bf;
-  --color-sun-ink: #14233a;
-  --color-trust: #2e6b4e;
-  --color-trust-soft: #e7f1ea;
-  --color-studio: #f4ede1;
-  --color-pop: #f0b03f;
-  --color-pop-ink: #14233a;
-  --color-court: #14233a;
-  --color-court-raised: #1d3150;
-  --color-court-ink: #fbf7f0;
-  --color-court-muted: #c2cad6;
+  --color-studio: #efefed;
+  --color-pop: #ff6a2b;
+  --color-pop-ink: #111;
+  --color-court: #111;
+  --color-court-raised: #1d1d1d;
+  --color-court-ink: #f5f5f3;
+  --color-court-muted: #b4b4ae;
   --color-danger: #9a3412;
-  --color-focus: #1f5fbf;
-  --color-header-bg: #fffdf9;
-  --color-header-ink: #14233a;
-  --color-header-hover: #f4ede1;
-  --color-footer-bg: #14233a;
-  --color-footer-ink: #fbf7f0;
-  --color-footer-muted: #c2cad6;
-  --color-footer-line: #2b4061;
+  --color-focus: #00519f;
+  --radius-card: 6px;
+  --radius-button: 4px;
+  --font-heading: 'Barlow Condensed', 'Oswald', 'Arial Narrow', 'Roboto Condensed', 'Helvetica Neue', sans-serif;
+  --heading-weight: 800;
+  --brand-weight: 800;
+  --heading-case: uppercase;
+  --heading-spacing: 0.005em;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', roboto, sans-serif;
+  --color-header-bg: #fff;
+  --color-header-ink: #111;
+  --color-header-hover: #f0f0ee;
+  --color-footer-bg: #111;
+  --color-footer-ink: #f5f5f3;
+  --color-footer-muted: #b4b4ae;
+  --color-footer-line: #2e2e2e;
+  --picture: linear-gradient(150deg, #2b2b2b, #4a4a48);
+  --picture-alt: linear-gradient(150deg, #efefec, #dededa);
   --color-on-photo: #fff;
-  --color-shade-0: rgb(20 35 58 / 0);
-  --color-shade-40: rgb(20 35 58 / 0.4);
-  --color-shade-80: rgb(20 35 58 / 0.82);
-  --picture: linear-gradient(150deg, #efe4d2, #f8f1e6);
-  --picture-alt: linear-gradient(150deg, #f4ede1, #fbf7f0);
-
-  /* Shape and depth. */
-  --radius-card: 16px;
-  --radius-tile: 12px;
-  --radius-button: 999px;
-  --shadow-soft: 0 1px 2px rgb(20 35 58 / 0.05), 0 8px 24px rgb(20 35 58 / 0.06);
-  --shadow-lift: 0 2px 4px rgb(20 35 58 / 0.06), 0 18px 40px rgb(20 35 58 / 0.12);
-
+  --color-shade-0: rgb(17 17 17 / 0);
+  --color-shade-40: rgb(17 17 17 / 0.4);
+  --color-shade-80: rgb(17 17 17 / 0.8);
   --animate-shimmer: shimmer 1.6s linear infinite;
 }
 

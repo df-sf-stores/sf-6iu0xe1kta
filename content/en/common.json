@@ -2,38 +2,22 @@
   "nav": {
     "label": "Main",
     "menu": "Menu",
-    "close": "Close menu",
-    "skip": "Skip to content",
     "submenu": "Submenu: {item}",
     "shop": "Shop",
-    "shopAll": "Shop all footwear",
-    "categories": "Shop by category",
-    "explore": "Explore",
-    "yours": "Your account",
-    "promoTitle": "Every pair, made to measure for your feet",
-    "promoAction": "Book a foot scan",
     "about": "About",
     "contact": "Contact"
   },
   "tools": {
     "search": "Search",
-    "searchClose": "Close search",
     "account": "Account",
     "wishlist": "Wishlist",
     "wishlistCount": "Wishlist, {count, plural, one {# item} other {# items}}",
     "cart": "Cart",
     "cartCount": "Cart, {count, plural, one {# item} other {# items}}",
-    "searchPrompt": "Search footwear…"
-  },
-  "announce": {
-    "visit": "Home visits and digital foot scans across {city}",
-    "visitAnywhere": "Home visits and digital foot scans available"
+    "searchPrompt": "Search products…"
   },
   "footer": {
     "note": "Thank you for shopping with us.",
-    "ctaTitle": "Not sure which pair suits your feet?",
-    "ctaBody": "Tell us about your feet and we will help you choose, or book a scan at home.",
-    "reach": "Talk to us",
     "shop": "Shop",
     "all": "Shop all",
     "help": "Help",
@@ -45,14 +29,8 @@
     "notice": "Legal notice",
     "faq": "FAQs",
     "orders": "My orders",
-    "trustLabel": "Shopping with us",
-    "trustSecure": "Secure, encrypted checkout",
-    "trustTrack": "Track every order from your account",
-    "trustMade": "Made to your own foot scan",
     "rights": "© 2026 {store}. All rights reserved.",
-    "poweredBy": "Powered by",
-    "poweredUrl": "https://www.dripfunnel.com/in/",
-    "poweredLogo": "DripFunnel",
     "whatsapp": "Chat with us on WhatsApp"
-  }
+  },
+  "announce": "Find your next pair"
 }
