@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { ArrowRight } from 'lucide-react'
-import { useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../Button'
 import { Retry } from '../interactive/Retry'
 import { GridPlaceholder, ProductGrid } from '../ProductCard'

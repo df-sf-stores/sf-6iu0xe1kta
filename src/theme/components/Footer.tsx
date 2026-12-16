@@ -1,5 +1,5 @@
 import { ChevronDown, Lock, Mail, MapPin, Phone, ShieldCheck, Truck } from 'lucide-react'
-import { ConsentSettingsButton, Link, PoweredBy, StoreLogo, ThemeImage, useStorefront, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { ConsentSettingsButton, Link, PoweredBy, StoreLogo, ThemeImage, useStorefront, type MenuItem } from '@shopevy/storefront-core/theme'
 import { WhatsAppIcon } from './Icons'
 import { footer as styles } from './styles/footer'
 import { ui } from './styles/ui'

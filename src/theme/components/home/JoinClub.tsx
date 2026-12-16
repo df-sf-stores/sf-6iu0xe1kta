@@ -1,5 +1,5 @@
 import { clsx } from 'clsx'
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../Button'
 import { home as styles } from '../styles/home'
 import { ui } from '../styles/ui'

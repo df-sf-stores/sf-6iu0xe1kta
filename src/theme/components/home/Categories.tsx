@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { ArrowRight } from 'lucide-react'
-import { useStorefront, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { useStorefront, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../Button'
 import { CategoryCard } from '../CategoryCard'
 import { Retry } from '../interactive/Retry'

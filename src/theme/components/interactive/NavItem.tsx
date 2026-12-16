@@ -3,7 +3,7 @@
 import { clsx } from 'clsx'
 import { ChevronDown } from 'lucide-react'
 import { useRef, useState, type ReactNode } from 'react'
-import { Link } from '@dripfunnel/storefront-core/theme'
+import { Link } from '@shopevy/storefront-core/theme'
 import { header as styles } from '../styles/header'
 
 /**

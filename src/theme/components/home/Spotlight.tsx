@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { ArrowRight, Check } from 'lucide-react'
-import { Image, Price, ThemeImage, useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Image, Price, ThemeImage, useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../Button'
 import { SectionHeading } from '../SectionHeading'
 import { Skeleton } from '../Skeleton'

@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react'
-import { Image, Link, ThemeImage, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, ThemeImage, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { home as styles } from './styles/home'
 
 /**

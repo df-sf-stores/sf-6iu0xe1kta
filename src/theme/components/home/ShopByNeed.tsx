@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { Activity, ArrowRight, Footprints, HeartPulse, MoveVertical } from 'lucide-react'
-import { Link, useStorefront, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { SectionHeading } from '../SectionHeading'
 import { home as styles } from '../styles/home'
 import { ui } from '../styles/ui'

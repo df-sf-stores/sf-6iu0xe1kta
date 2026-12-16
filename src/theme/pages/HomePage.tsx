@@ -1,4 +1,4 @@
-import { useCollections } from '@dripfunnel/storefront-core/theme'
+import { useCollections } from '@shopevy/storefront-core/theme'
 import { HeroBanner } from '../components/HeroBanner'
 import { Categories } from '../components/home/Categories'
 import { FitHelp } from '../components/home/FitHelp'

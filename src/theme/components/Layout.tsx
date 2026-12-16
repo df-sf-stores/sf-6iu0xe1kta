@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, Link, PreviewBanner, useCollections, useMenu, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, Link, PreviewBanner, useCollections, useMenu, useStorefront } from '@shopevy/storefront-core/theme'
 import { Footer } from './Footer'
 import { Header } from './Header'
 import { WhatsAppIcon } from './Icons'

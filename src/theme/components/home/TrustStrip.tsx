@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { HeartPulse, House, Ruler, ScanLine } from 'lucide-react'
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { home as styles } from '../styles/home'
 import { ui } from '../styles/ui'
 

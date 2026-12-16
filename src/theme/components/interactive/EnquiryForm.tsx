@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Form, Link, PhoneField, Select, SubmitButton, TextField, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Form, Link, PhoneField, Select, SubmitButton, TextField, useStorefront } from '@shopevy/storefront-core/theme'
 import { WhatsAppIcon } from '../Icons'
 import { account } from '../styles/account'
 import { contact as styles } from '../styles/contact'

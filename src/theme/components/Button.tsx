@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link } from '@dripfunnel/storefront-core/theme'
+import { Link } from '@shopevy/storefront-core/theme'
 import { ui } from './styles/ui'
 
 export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'sun' | 'light'

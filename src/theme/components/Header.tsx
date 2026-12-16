@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { ArrowRight, Heart, House, Package, ShoppingBag, User } from 'lucide-react'
-import { Link, SearchField, StoreLogo, ThemeImage, useCart, useStorefront, useWishlist, type CollectionCard, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Link, SearchField, StoreLogo, ThemeImage, useCart, useStorefront, useWishlist, type CollectionCard, type MenuItem } from '@shopevy/storefront-core/theme'
 import { WhatsAppIcon } from './Icons'
 import { MobileMenu } from './interactive/MobileMenu'
 import { NavItem } from './interactive/NavItem'

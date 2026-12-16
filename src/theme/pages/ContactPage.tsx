@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone } from 'lucide-react'
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../components/Button'
 import { Layout } from '../components/Layout'
 import { WhatsAppIcon } from '../components/Icons'

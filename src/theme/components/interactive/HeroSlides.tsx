@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { clsx } from 'clsx'
 import { Pause, Play } from 'lucide-react'
-import { useReducedMotion, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useReducedMotion, useStorefront } from '@shopevy/storefront-core/theme'
 import { home as styles } from '../styles/home'
 import hero from '../../styles/hero.module.css'
 

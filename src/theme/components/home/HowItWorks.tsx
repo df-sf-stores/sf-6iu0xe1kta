@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { Footprints, Hammer, ScanLine, Truck } from 'lucide-react'
-import { ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../Button'
 import { SectionHeading } from '../SectionHeading'
 import { home as styles } from '../styles/home'

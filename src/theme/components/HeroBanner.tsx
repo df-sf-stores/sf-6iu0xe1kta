@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { ArrowRight } from 'lucide-react'
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from './Button'
 import { HeroSlides } from './interactive/HeroSlides'
 import { home as styles } from './styles/home'

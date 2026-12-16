@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { CircleCheck } from 'lucide-react'
-import { FaqList, Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { FaqList, Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { ButtonLink } from '../Button'
 import { SectionHeading } from '../SectionHeading'
 import { home as styles } from '../styles/home'
